@@ -19,7 +19,7 @@
 영업 담당자가 고객 요구사항을 입력하면 미팅용 발표 자료를 생성하는 B2B 서비스<br><br>
 <b>담당</b> 자료 생성 기능의 프론트엔드와 AI 서버<br>
 <b>결과</b> 검수한 근거 데이터 300장 확정<br><br>
-<a href="https://znu1.github.io/#zipy">포트폴리오에서 보기</a>
+<a href="https://znu1.github.io/?p=zipy#zipy">포트폴리오에서 보기</a>
 <details>
 <summary>자세히 보기</summary>
 <br>
@@ -36,7 +36,7 @@
 스타트업 정보를 수집, 분석해 투자 평가 보고서를 생성하는 멀티 에이전트 시스템<br><br>
 <b>담당</b> 보고서 생성 Agent, 사실 검증 Agent<br>
 <b>결과</b> 보고서 수치 37건이 분석 결과와 전부 일치<br><br>
-<a href="https://github.com/ZNU1/ai-startup-investment-agent">코드 보기</a> | <a href="https://znu1.github.io/#invest">포트폴리오에서 보기</a>
+<a href="https://github.com/ZNU1/ai-startup-investment-agent">코드 보기</a> | <a href="https://znu1.github.io/?p=invest#invest">포트폴리오에서 보기</a>
 <details>
 <summary>자세히 보기</summary>
 <br>
@@ -55,7 +55,7 @@
 신조어와 밈의 의미, 유래를 근거와 함께 답하는 RAG 기반 검색 서비스<br><br>
 <b>담당</b> 검색용 데이터셋 구축<br>
 <b>결과</b> 최신 밈 20문항 정답 1문항에서 18문항 (팀 평가)<br><br>
-<a href="https://znu1.github.io/#mieum">포트폴리오에서 보기</a>
+<a href="https://znu1.github.io/?p=mieum#mieum">포트폴리오에서 보기</a>
 <details>
 <summary>자세히 보기</summary>
 <br>
@@ -72,7 +72,7 @@
 초기 100사이클 데이터로 리튬이온 배터리 수명을 예측하는 회귀 모델<br><br>
 <b>담당</b> 탐색적 데이터 분석, 예측 오차 검증<br>
 <b>결과</b> 미학습 배치 39개 셀 중 38개의 과대 예측 확인<br><br>
-<a href="https://github.com/ZNU1/ess-battery-project">코드 보기</a> | <a href="https://znu1.github.io/#ess">포트폴리오에서 보기</a>
+<a href="https://github.com/ZNU1/ess-battery-project">코드 보기</a> | <a href="https://znu1.github.io/?p=ess#ess">포트폴리오에서 보기</a>
 <details>
 <summary>자세히 보기</summary>
 <br>
